@@ -6,8 +6,8 @@ export default function Home() {
     <div className={styles.container}>
       <header className={styles.hero}>
         <div className={styles.heroText}>
-          <img src="/logo_nxchile.png" alt="Nexo Chile" className={styles.logo} />
-          <h1 className={styles.title}>INN Web – NXChile</h1>
+          <img src="/logo_nxchile.png" alt="BPIP" className={styles.logo} />
+          <h1 className={styles.title}>INN Web – BPIP SpA</h1>
           <p className={styles.subtitle}>
             Soluciones digitales para gestión, control y cumplimiento normativo.
           </p>
